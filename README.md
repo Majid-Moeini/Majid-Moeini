@@ -6,16 +6,19 @@
 ### My Journey
 
 `Embedded Systems` → `Frontend Development` → `Software Engineering`
-
+```md
 - Started with low-level programming and hardware-oriented systems
 - transitioned into web development, focusing on frontend development
 - and now expanding my knowledge of full-stack development, system design, and software architecture.
+```
 
-currently:
-- building: web applications and real-world products
-- focusing: React, Next.js, and frontend engineering
-- exploring: backend development, software architecture, and system design
-- learning: algorithms, data structures, and engineering fundamentals
+#### currently :
+```yaml
+building:   Web applications and real-world products
+focusing:  React, Next.js, and frontend engineering
+exploring: Backend development, software architecture, and system design
+learning:  Algorithms, data structures, and engineering fundamentals
+```
 
 [My Website ↗](https://majidmoeini.ir) · [The toolbox ↓](#-the-toolbox) · [Things I've worked on ↓](#-things-ive-worked-on) · [Engineering mindset ↓](#-a-few-thoughts-about-engineering)
 
