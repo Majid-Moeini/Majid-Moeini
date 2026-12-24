@@ -4,12 +4,17 @@
 
 ```mermaid
 flowchart LR
-    A["Embedded Systems"]
-    B["Frontend Development"]
-    C["Software Engineering"]
-    D["Building Complete Products"]
+    A["⚙️ Embedded Systems<br/>Low-Level Programming"]
+    B["🌐 Frontend Development<br/>JavaScript · React · Next.js"]
+    C["🏗️ Software Engineering<br/>Full-Stack · System Design · Architecture"]
+    D["🚀 Software Engineer<br/>Building Complete Products"]
 
     A --> B --> C --> D
+
+    style A fill:#263238,color:#fff,stroke:#607D8B
+    style B fill:#174B70,color:#fff,stroke:#42A5F5
+    style C fill:#5C3B16,color:#fff,stroke:#FFA726
+    style D fill:#245C43,color:#fff,stroke:#66BB6A
 ```
 
 
