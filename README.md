@@ -3,13 +3,15 @@
 **Frontend Developer · React & Next.js · On my way to becoming a Software Engineer**
 
 
-flowchart LR
-    A["Embedded Systems"]
+flowchart TD
+    A["Embedded Systems & Low-Level Programming"]
     B["Frontend Development"]
-    C["Software Engineering"]
+    C["Software Engineering & System Design"]
     D["Building Complete Products"]
 
-    A --> B --> C --> D
+    A --> B
+    B --> C
+    C --> D
 
 
 I started my journey with **Embedded Systems and low-level programming**, where I learned to work close to the hardware and understand how systems operate under the hood.
