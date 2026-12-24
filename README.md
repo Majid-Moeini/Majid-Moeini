@@ -2,20 +2,46 @@
 
 **Frontend Developer · React & Next.js · On my way to becoming a Software Engineer**
 
-```mermaid
-flowchart LR
-    A["⚙️ Embedded Systems<br/>Low-Level Programming"]
-    B["🌐 Frontend Development<br/>JavaScript · React · Next.js"]
-    C["🏗️ Software Engineering<br/>Full-Stack · System Design · Architecture"]
-    D["🚀 Software Engineer<br/>Building Complete Products"]
 
-    A --> B --> C --> D
+<h2 align="center">My Journey</h2>
 
-    style A fill:#263238,color:#fff,stroke:#607D8B
-    style B fill:#174B70,color:#fff,stroke:#42A5F5
-    style C fill:#5C3B16,color:#fff,stroke:#FFA726
-    style D fill:#245C43,color:#fff,stroke:#66BB6A
-```
+<p align="center">
+  <i>From low-level programming to building complete software products.</i>
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="30%">
+      <h3>01. Embedded Systems</h3>
+      <sub>My Starting Point</sub>
+      <br/><br/>
+      Low-level Programming<br/>
+      Hardware & System Internals
+    </td>
+    <td align="center" width="5%">→</td>
+    <td align="center" width="30%">
+      <h3>02. Frontend Development</h3>
+      <sub>My Next Chapter</sub>
+      <br/><br/>
+      JavaScript & React<br/>
+      Next.js & Web Applications
+    </td>
+    <td align="center" width="5%">→</td>
+    <td align="center" width="30%">
+      <h3>03. Software Engineering</h3>
+      <sub>Where I'm Heading</sub>
+      <br/><br/>
+      Full-Stack Development<br/>
+      System Design & Architecture
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>My Goal:</b> Becoming a Software Engineer capable of
+  understanding, designing, and building complete products.
+</p>
+
 
 
 I started my journey with **Embedded Systems and low-level programming**, where I learned to work close to the hardware and understand how systems operate under the hood.
