@@ -15,8 +15,11 @@
 #### currently :
 ```yaml
 building:   Web applications and real-world products
+
 focusing:  React, Next.js, and frontend engineering
+
 exploring: Backend development, software architecture, and system design
+
 learning:  Algorithms, data structures, and engineering fundamentals
 ```
 
