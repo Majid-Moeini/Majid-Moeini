@@ -2,6 +2,16 @@
 
 **Frontend Developer · React & Next.js · On my way to becoming a Software Engineer**
 
+
+flowchart LR
+    A["Embedded Systems"]
+    B["Frontend Development"]
+    C["Software Engineering"]
+    D["Building Complete Products"]
+
+    A --> B --> C --> D
+
+
 I started my journey with **Embedded Systems and low-level programming**, where I learned to work close to the hardware and understand how systems operate under the hood.
 
 Later, I chose **Web Development** as my next chapter, focusing on frontend development and building applications with JavaScript, React, and Next.js.
