@@ -3,54 +3,13 @@
 **Frontend Developer · React & Next.js · On my way to becoming a Software Engineer**
 
 
-<h2 align="center">My Journey</h2>
+### My Journey
 
-<p align="center">
-  <i>From low-level programming to building complete software products.</i>
-</p>
+`Embedded Systems` → `Frontend Development` → `Software Engineering`
 
-<table align="center">
-  <tr>
-    <td align="center" width="30%">
-      <h3>01. Embedded Systems</h3>
-      <sub>My Starting Point</sub>
-      <br/><br/>
-      Low-level Programming<br/>
-      Hardware & System Internals
-    </td>
-    <td align="center" width="5%">→</td>
-    <td align="center" width="30%">
-      <h3>02. Frontend Development</h3>
-      <sub>My Next Chapter</sub>
-      <br/><br/>
-      JavaScript & React<br/>
-      Next.js & Web Applications
-    </td>
-    <td align="center" width="5%">→</td>
-    <td align="center" width="30%">
-      <h3>03. Software Engineering</h3>
-      <sub>Where I'm Heading</sub>
-      <br/><br/>
-      Full-Stack Development<br/>
-      System Design & Architecture
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <b>My Goal:</b> Becoming a Software Engineer capable of
-  understanding, designing, and building complete products.
-</p>
-
-
-
-I started my journey with **Embedded Systems and low-level programming**, where I learned to work close to the hardware and understand how systems operate under the hood.
-
-Later, I chose **Web Development** as my next chapter, focusing on frontend development and building applications with JavaScript, React, and Next.js.
-
-Now, I'm expanding beyond the frontend, exploring other parts of the stack and going deeper into **software engineering, system design, and architecture**.
-
-My goal is to become a well-rounded Software Engineer who can understand, design, and build complete web-based products.
+- Started with low-level programming and hardware-oriented systems
+- transitioned into web development, focusing on frontend development
+- and now expanding my knowledge of full-stack development, system design, and software architecture.
 
 currently:
 - building: web applications and real-world products
@@ -60,7 +19,6 @@ currently:
 
 [My Website ↗](https://majidmoeini.ir) · [The toolbox ↓](#-the-toolbox) · [Things I've worked on ↓](#-things-ive-worked-on) · [Engineering mindset ↓](#-a-few-thoughts-about-engineering)
 
----
 
 ## 🔧 Things I've worked on
 
@@ -74,7 +32,6 @@ A connected-car platform that brings vehicle services and digital experiences to
 
 [Website ↗](https://r-icap.com) · [Web Application ↗](https://r-icap.com/webapp/) · [Online Store ↗](https://r-icap.com/shop/)
 
-*The source code is proprietary and belongs to the company.*
 
 **Personal Projects**
 
@@ -82,7 +39,6 @@ A connected-car platform that brings vehicle services and digital experiences to
 - **Personal Portfolio:** My personal website and a playground for frontend experiments. [Live ↗](https://majidmoeini.ir)
 - **Market Price:** A web application focused on presenting market price information. [Repository ↗](https://github.com/Majid-Moeini/market-price)
 
----
 
 ## 🧰 The toolbox
 
@@ -113,33 +69,8 @@ Embedded Systems · C++ · Hardware/Software Integration
 
 ---
 
-## 🧭 Currently exploring
-
-- Backend development and API design
-- Software Architecture and System Design
-- Domain-Driven Design (DDD)
-- Data Structures and Algorithms
-- Design Patterns and Clean Code
-- Web Performance and Technical SEO
-
----
-
-## 🧠 A few thoughts about engineering
-
-- Understand the problem before choosing the technology.
-- Prefer simple solutions over unnecessary complexity.
-- Good code should be understandable, not just functional.
-- Building a product means thinking beyond the code itself.
-- Always leave room to learn, question, and improve.
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Majid-Moeini&show_icons=true&hide_border=true&theme=transparent)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Majid-Moeini&layout=compact&hide_border=true&theme=transparent)
 
 ---
 
-*Still learning. Still building. Becoming a better engineer, one project at a time.*
+Always Improving | 改善
